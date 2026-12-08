@@ -183,7 +183,7 @@ def generate_contribution_snake(stats: dict) -> str:
     step = 18
     cell = 14
 
-    # Build 3 distinct randomized cycles with different start/end states and directions
+    # 120+ randomized snake animation variants (8 traversal modes x random offsets x directions x palettes)
     def build_random_cycle(mode: int) -> list[tuple[int, int]]:
         pts: list[tuple[int, int]] = []
         col_offset = random.randint(0, cols - 1)
@@ -195,45 +195,94 @@ def generate_contribution_snake(stats: dict) -> str:
         if random.random() < 0.5:
             row_seq.reverse()
 
-        if mode == 0:
-            # Column-first with randomized start/end and per-column direction
+        m = mode % 8
+        if m == 0:
             for c in col_seq:
                 r_list = list(row_seq)
                 if random.random() < 0.5:
                     r_list.reverse()
                 for r in r_list:
                     pts.append((c, r))
-        elif mode == 1:
-            # Row-first with randomized start/end and per-row direction
+        elif m == 1:
             for r in row_seq:
                 c_list = list(col_seq)
                 if random.random() < 0.5:
                     c_list.reverse()
                 for c in c_list:
                     pts.append((c, r))
-        else:
-            # Diagonal-stepped randomized sweep with different start/end
+        elif m == 2:
             for step_i in range(cols + rows - 1):
-                diag = [
-                    (c, step_i - c)
-                    for c in col_seq
-                    if 0 <= step_i - c < rows
-                ]
+                diag = [(c, step_i - c) for c in col_seq if 0 <= step_i - c < rows]
                 if random.random() < 0.5:
                     diag.reverse()
                 pts.extend(diag)
+        elif m == 3:
+            for step_i in range(-(rows - 1), cols):
+                diag = [(c, c - step_i) for c in col_seq if 0 <= c - step_i < rows]
+                if random.random() < 0.5:
+                    diag.reverse()
+                pts.extend(diag)
+        elif m == 4:
+            # Quadrant block sweep
+            mid_c = cols // 2
+            quads = [col_seq[:mid_c], col_seq[mid_c:]]
+            if random.random() < 0.5:
+                quads.reverse()
+            for q in quads:
+                for c in q:
+                    r_list = list(row_seq)
+                    if random.random() < 0.5:
+                        r_list.reverse()
+                    for r in r_list:
+                        pts.append((c, r))
+        elif m == 5:
+            # Interleaved even/odd columns
+            even_cols = [c for i, c in enumerate(col_seq) if i % 2 == 0]
+            odd_cols = [c for i, c in enumerate(col_seq) if i % 2 == 1]
+            for c in even_cols + odd_cols:
+                for r in (row_seq if c % 2 == 0 else list(reversed(row_seq))):
+                    pts.append((c, r))
+        elif m == 6:
+            # Interleaved even/odd rows
+            even_rows = [r for i, r in enumerate(row_seq) if i % 2 == 0]
+            odd_rows = [r for i, r in enumerate(row_seq) if i % 2 == 1]
+            for r in even_rows + odd_rows:
+                for c in (col_seq if r % 2 == 0 else list(reversed(col_seq))):
+                    pts.append((c, r))
+        else:
+            # Perimeter-inward / spiral-like sweep
+            top, bottom, left, right = 0, rows - 1, 0, cols - 1
+            while top <= bottom and left <= right:
+                for c in range(left, right + 1):
+                    pts.append((c, top))
+                top += 1
+                for r in range(top, bottom + 1):
+                    pts.append((right, r))
+                right -= 1
+                if top <= bottom:
+                    for c in range(right, left - 1, -1):
+                        pts.append((c, bottom))
+                    bottom -= 1
+                if left <= right:
+                    for r in range(bottom, top - 1, -1):
+                        pts.append((left, r))
+                    left += 1
+            if random.random() < 0.5:
+                pts.reverse()
         return pts
 
-    path_coords: list[tuple[int, int]] = (
-        build_random_cycle(0) + build_random_cycle(1) + build_random_cycle(2)
-    )
+    modes = random.sample(range(8), 4)
+    path_coords: list[tuple[int, int]] = []
+    for m in modes:
+        path_coords.extend(build_random_cycle(m))
+
     hit_step: dict[tuple[int, int], int] = {}
     for idx, coord in enumerate(path_coords):
         if coord not in hit_step:
             hit_step[coord] = idx
 
     n_steps = len(path_coords)
-    dur_sec = 42
+    dur_sec = random.randint(44, 60)
     key_times = ";".join(f"{i / (n_steps - 1):.4f}" for i in range(n_steps))
 
     # Build grid cell rects
