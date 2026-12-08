@@ -6,7 +6,7 @@
 
 <br />
 
-<img src="./assets/animated/profile-avatar.svg?v=2" width="165" alt="Sharath Kumar C" />
+<img src="./assets/animated/profile-avatar.svg?v=3" width="165" alt="Sharath Kumar C" />
 
 <br />
 

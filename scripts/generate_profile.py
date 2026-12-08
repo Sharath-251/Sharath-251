@@ -49,7 +49,7 @@ def main() -> int:
 
 <br />
 
-<img src="./assets/animated/profile-avatar.svg?v=2" width="165" alt="{p["name"]}" />
+<img src="./assets/animated/profile-avatar.svg?v=3" width="165" alt="{p["name"]}" />
 
 <br />
 
