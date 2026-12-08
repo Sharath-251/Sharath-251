@@ -1,0 +1,94 @@
+{
+  "profile": {
+    "name": "Sharath Kumar C",
+    "username": "Sharath-251",
+    "linkedin_url": "https://www.linkedin.com/in/sharath-kumar-aa059a314/",
+    "headline": "Full Stack Developer | AI Enthusiast | Marketing | Product Testing",
+    "about_me": "Computer Science Engineering student at Maharaja Institute of Technology, Mysore. Passionate about Full-Stack Development, Artificial Intelligence, and building innovative real-world projects. Exploring new technologies, solving problems, and turning ideas into practical solutions. Always learning. Always building.",
+    "location": "Mysore, Karnataka, India",
+    "email": "sharathkumar200710@gmail.com",
+    "portfolio_url": "https://portfolio-sharath-f7b9.vercel.app/",
+    "profile_image": "./Sharath-251.jpeg",
+    "currently_learning": "AI & Machine Learning, Data Analytics, Database Management, Backend Development",
+    "currently_building": "Campuss Pass, Software Testing & Marketing Workflows",
+    "career_goals": "Engineering practical AI-assisted and full-stack software products while bridging product testing and growth.",
+    "interests": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Full Stack Development",
+      "Database Management",
+      "Computer Networking",
+      "Technology",
+      "Digital Marketing",
+      "Prompt Engineering"
+    ]
+  },
+  "theme": {
+    "name": "MIDNIGHT NEXUS",
+    "midnight_black": "#090711",
+    "deep_violet": "#100B1D",
+    "dark_violet_surface": "#191329",
+    "elevated_surface": "#211832",
+    "primary_violet": "#A78BFA",
+    "electric_blue": "#38BDF8",
+    "cyber_red": "#FB5252",
+    "solar_yellow": "#FACC15",
+    "neon_green": "#4ADE80",
+    "text_primary": "#F8FAFC",
+    "text_muted": "#94A3B8"
+  },
+  "tech_stack": {
+    "programming": [
+      { "name": "C", "status": "Familiar", "color": "38BDF8", "logo": "c" },
+      { "name": "C++", "status": "Familiar", "color": "38BDF8", "logo": "cplusplus" },
+      { "name": "Java", "status": "Familiar", "color": "FB5252", "logo": "openjdk" },
+      { "name": "Python", "status": "Used", "color": "FACC15", "logo": "python" },
+      { "name": "C#", "status": "Exploring", "color": "A78BFA", "logo": "csharp" }
+    ],
+    "frontend": [
+      { "name": "HTML5", "status": "Used", "color": "FB5252", "logo": "html5" },
+      { "name": "CSS3", "status": "Used", "color": "38BDF8", "logo": "css3" },
+      { "name": "JavaScript", "status": "Used", "color": "FACC15", "logo": "javascript" },
+      { "name": "TypeScript", "status": "Familiar", "color": "38BDF8", "logo": "typescript" },
+      { "name": "React", "status": "Used", "color": "38BDF8", "logo": "react" },
+      { "name": "Next.js", "status": "Familiar", "color": "FFFFFF", "logo": "nextdotjs" }
+    ],
+    "backend": [
+      { "name": "FastAPI", "status": "Exploring", "color": "4ADE80", "logo": "fastapi" },
+      { "name": "Node.js", "status": "Familiar", "color": "4ADE80", "logo": "nodedotjs" }
+    ],
+    "ai_ml": [
+      { "name": "Gemini API", "status": "Used", "color": "A78BFA", "logo": "googlegemini" },
+      { "name": "Google AI Studio", "status": "Used", "color": "38BDF8", "logo": "google" },
+      { "name": "Prompt Engineering", "status": "Used", "color": "4ADE80", "logo": "openai" }
+    ],
+    "databases": [
+      { "name": "SQL", "status": "Familiar", "color": "38BDF8", "logo": "postgresql" },
+      { "name": "MongoDB", "status": "Exploring", "color": "4ADE80", "logo": "mongodb" },
+      { "name": "SQLite", "status": "Familiar", "color": "38BDF8", "logo": "sqlite" }
+    ],
+    "cloud_tools": [
+      { "name": "Git", "status": "Used", "color": "FB5252", "logo": "git" },
+      { "name": "GitHub", "status": "Used", "color": "A78BFA", "logo": "github" },
+      { "name": "Vercel", "status": "Used", "color": "FFFFFF", "logo": "vercel" }
+    ]
+  },
+  "projects": [
+    {
+      "name": "Campuss Pass",
+      "description": "Campus pass management and digital workflow system currently in active development.",
+      "stack": ["Full Stack", "Database"],
+      "status": "In Development",
+      "repo_url": "https://github.com/Sharath-251",
+      "demo_url": ""
+    },
+    {
+      "name": "Developer Portfolio",
+      "description": "Personal portfolio showcasing projects, technical skills, and contact channels.",
+      "stack": ["Next.js", "React", "Vercel"],
+      "status": "Live",
+      "repo_url": "https://github.com/Sharath-251",
+      "demo_url": "https://portfolio-sharath-f7b9.vercel.app/"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 190" width="540" height="190">
+  <rect width="540" height="190" rx="12" fill="#090711" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" />
+  <rect x="0" y="0" width="540" height="36" rx="12" fill="#151020" />
+  <text x="270" y="22" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">
+    LANGUAGE DISTRIBUTION // PUBLIC REPOSITORIES
+  </text>
+  <text x="270" y="110" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">No public language data available yet.</text>
+</svg>

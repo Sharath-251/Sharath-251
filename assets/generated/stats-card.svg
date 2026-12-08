@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 190" width="540" height="190">
+  <rect width="540" height="190" rx="12" fill="#090711" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1.5" />
+  <rect x="0" y="0" width="540" height="36" rx="12" fill="#151020" />
+  <circle cx="20" cy="18" r="5" fill="#FB5252" />
+  <circle cx="38" cy="18" r="5" fill="#FACC15" />
+  <circle cx="56" cy="18" r="5" fill="#4ADE80" />
+  <text x="270" y="22" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">
+    MIDNIGHT NEXUS // GITHUB TELEMETRY (Sharath-251)
+  </text>
+
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <rect x="24" y="54" width="112" height="86" rx="8" fill="#191329" stroke="#38BDF8" stroke-opacity="0.3" />
+    <text x="80" y="90" text-anchor="middle" fill="#38BDF8" font-size="24" font-weight="700">0</text>
+    <text x="80" y="118" text-anchor="middle" fill="#94A3B8" font-size="11">PUBLIC REPOS</text>
+
+    <rect x="150" y="54" width="112" height="86" rx="8" fill="#191329" stroke="#FACC15" stroke-opacity="0.3" />
+    <text x="206" y="90" text-anchor="middle" fill="#FACC15" font-size="24" font-weight="700">0</text>
+    <text x="206" y="118" text-anchor="middle" fill="#94A3B8" font-size="11">TOTAL STARS</text>
+
+    <rect x="276" y="54" width="112" height="86" rx="8" fill="#191329" stroke="#A78BFA" stroke-opacity="0.3" />
+    <text x="332" y="90" text-anchor="middle" fill="#A78BFA" font-size="24" font-weight="700">0</text>
+    <text x="332" y="118" text-anchor="middle" fill="#94A3B8" font-size="11">TOTAL FORKS</text>
+
+    <rect x="402" y="54" width="114" height="86" rx="8" fill="#191329" stroke="#4ADE80" stroke-opacity="0.3" />
+    <text x="459" y="90" text-anchor="middle" fill="#4ADE80" font-size="24" font-weight="700">0</text>
+    <text x="459" y="118" text-anchor="middle" fill="#94A3B8" font-size="11">FOLLOWERS</text>
+  </g>
+
+  <text x="270" y="170" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="10">
+    Synced via GitHub API • Last updated: 2026-12-08
+  </text>
+</svg>

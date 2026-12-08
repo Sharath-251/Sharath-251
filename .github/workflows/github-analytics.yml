@@ -1,0 +1,41 @@
+name: GitHub Analytics Refresh
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch GitHub stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_github_stats.py
+
+      - name: Generate analytics SVGs
+        run: python scripts/generate_analytics.py
+
+      - name: Commit updated analytics if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(analytics): refresh Midnight Nexus GitHub telemetry"
+            git push
+          else
+            echo "No analytics changes to commit."
+          fi
