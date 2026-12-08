@@ -183,33 +183,45 @@ def generate_contribution_snake(stats: dict) -> str:
     step = 18
     cell = 14
 
-    # Build 3 distinct randomized cycles so each 15s cycle moves differently
+    # Build 3 distinct randomized cycles with different start/end states and directions
     def build_random_cycle(mode: int) -> list[tuple[int, int]]:
         pts: list[tuple[int, int]] = []
+        col_offset = random.randint(0, cols - 1)
+        row_offset = random.randint(0, rows - 1)
+        col_seq = [(c + col_offset) % cols for c in range(cols)]
+        row_seq = [(r + row_offset) % rows for r in range(rows)]
+        if random.random() < 0.5:
+            col_seq.reverse()
+        if random.random() < 0.5:
+            row_seq.reverse()
+
         if mode == 0:
-            # Column-wise with randomized row direction per column
-            for c in range(cols):
-                r_list = list(range(rows))
+            # Column-first with randomized start/end and per-column direction
+            for c in col_seq:
+                r_list = list(row_seq)
                 if random.random() < 0.5:
                     r_list.reverse()
                 for r in r_list:
                     pts.append((c, r))
         elif mode == 1:
-            # Row-wise serpentine with randomized column direction
-            for r in range(rows):
-                c_list = list(range(cols))
-                if (r % 2 == 1) ^ (random.random() < 0.35):
+            # Row-first with randomized start/end and per-row direction
+            for r in row_seq:
+                c_list = list(col_seq)
+                if random.random() < 0.5:
                     c_list.reverse()
                 for c in c_list:
                     pts.append((c, r))
         else:
-            # Reverse column-wise with randomized row order
-            for c in range(cols - 1, -1, -1):
-                r_list = list(range(rows))
+            # Diagonal-stepped randomized sweep with different start/end
+            for step_i in range(cols + rows - 1):
+                diag = [
+                    (c, step_i - c)
+                    for c in col_seq
+                    if 0 <= step_i - c < rows
+                ]
                 if random.random() < 0.5:
-                    r_list.reverse()
-                for r in r_list:
-                    pts.append((c, r))
+                    diag.reverse()
+                pts.extend(diag)
         return pts
 
     path_coords: list[tuple[int, int]] = (
