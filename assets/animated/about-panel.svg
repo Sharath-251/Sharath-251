@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="abBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="220" rx="14" fill="#090711" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1.5" />
+  <rect x="0" y="0" width="1100" height="36" rx="14" fill="#151020" />
+  <circle cx="22" cy="18" r="5" fill="#FB5252" />
+  <circle cx="40" cy="18" r="5" fill="#FACC15" />
+  <circle cx="58" cy="18" r="5" fill="#4ADE80">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="550" y="22" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">
+    nexus@mysore:~$ cat ./profile.md
+  </text>
+  <rect x="0" y="35" width="1100" height="2" fill="url(#abBorder)">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3.5s" repeatCount="indefinite" />
+  </rect>
+
+  <text x="32" y="72" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="15">
+    Computer Science Engineering student at <tspan fill="#A78BFA" font-weight="600">Maharaja Institute of Technology, Mysore</tspan>.
+  </text>
+  <text x="32" y="102" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="14">
+    Passionate about <tspan fill="#38BDF8" font-weight="600">Full-Stack Development</tspan>, <tspan fill="#A78BFA" font-weight="600">Artificial Intelligence</tspan>, and building practical real-world software.
+  </text>
+  <text x="32" y="132" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="14">
+    Bridging engineering, <tspan fill="#4ADE80" font-weight="600">Product Testing</tspan>, and <tspan fill="#FACC15" font-weight="600">Digital Marketing</tspan> to ship reliable products.
+  </text>
+
+  <rect x="32" y="156" width="1036" height="44" rx="8" fill="#151020" stroke="#38BDF8" stroke-opacity="0.25" />
+  <text x="48" y="182" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">
+    <tspan fill="#4ADE80">●</tspan> LOCATION: <tspan fill="#F8FAFC">Mysore, Karnataka, India</tspan>   |   <tspan fill="#A78BFA">▸</tspan> GOAL: <tspan fill="#E2E8F0">Engineering practical AI-assisted and full-stack software products while bridging product testing and growth.</tspan>
+  </text>
+</svg>

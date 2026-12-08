@@ -72,6 +72,7 @@ def main() -> int:
   <a href="mailto:{p["email"]}">
     <img src="https://img.shields.io/badge/Email-090711?style=for-the-badge&logo=gmail&logoColor=FB5252" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username={p["username"]}&color=A78BFA&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 </div>
@@ -80,39 +81,17 @@ def main() -> int:
 
 ### `01 // ABOUT ME`
 
-> **`nexus@mysore:~$`** `cat ./profile.md`
-
-{p["about_me"]}
-
-- **Location:** {p["location"]}
-- **Career Focus:** {p["career_goals"]}
+<div align="center">
+  <img src="./assets/animated/about-panel.svg" width="100%" alt="About Me Animated Terminal" />
+</div>
 
 <img src="./assets/midnight-nexus-divider.svg" width="100%" alt="Section Divider" />
 
 ### `02 // DEVELOPER STATUS`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b><code>[EXPLORING]</code></b><br />
-      {p["currently_learning"]}
-    </td>
-    <td width="50%" valign="top">
-      <b><code>[BUILDING]</code></b><br />
-      {p["currently_building"]}
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><code>[COLLABORATING_ON]</code></b><br />
-      Full-Stack Web Apps, AI-Assisted Tools, QA &amp; Product Testing
-    </td>
-    <td width="50%" valign="top">
-      <b><code>[LEARNING_QUEUE]</code></b><br />
-      Applied ML Pipelines, Scalable Backend Systems, Prompt Engineering
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/animated/status-panel.svg" width="100%" alt="Developer Status Animated Dashboard" />
+</div>
 
 <img src="./assets/midnight-nexus-divider.svg" width="100%" alt="Section Divider" />
 
@@ -137,23 +116,17 @@ def main() -> int:
 
 ### `04 // AREAS OF INTEREST`
 
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│  MIDNIGHT NEXUS // RESEARCH & DOMAIN MATRIX                             │
-├─────────────────────────────────────────────────────────────────────────┤
-│  ▸ Artificial Intelligence   │ Applied LLM workflows & Gemini API       │
-│  ▸ Machine Learning          │ Predictive models & data analysis        │
-│  ▸ Full Stack Development    │ End-to-end web apps (React / Next / API) │
-│  ▸ Database Systems          │ Relational & NoSQL schema design         │
-│  ▸ Computer Networking       │ Protocols, architecture & diagnostics    │
-│  ▸ Digital Marketing         │ Product positioning & growth strategy    │
-│  ▸ Prompt Engineering        │ Structured prompting & AI evaluation     │
-└─────────────────────────────────────────────────────────────────────────┘
-```
+<div align="center">
+  <img src="./assets/animated/interests-panel.svg" width="100%" alt="Areas of Interest Animated Matrix" />
+</div>
 
 <img src="./assets/midnight-nexus-divider.svg" width="100%" alt="Section Divider" />
 
 ### `05 // PROJECT SHOWCASE`
+
+<div align="center">
+  <img src="./assets/animated/projects-panel.svg" width="100%" alt="Project Showcase Animated Cards" />
+</div>
 
 | Project | Description | Stack | Status | Links |
 | :--- | :--- | :--- | :--- | :--- |
@@ -179,6 +152,15 @@ def main() -> int:
 <a href="https://github.com/{p["username"]}">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username={p["username"]}&bg_color=090711&color=A78BFA&line=38BDF8&point=FB5252&area=true&hide_border=false&border_color=151020" width="95%" alt="Contribution Activity Graph" />
 </a>
+
+<br /><br />
+
+<!-- Animated Contribution Snake (Generated via .github/workflows/contribution-snake.yml) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/{p["username"]}/{p["username"]}/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/{p["username"]}/{p["username"]}/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/{p["username"]}/{p["username"]}/output/github-contribution-grid-snake-dark.svg" width="95%" alt="GitHub Contribution Snake Animation" />
+</picture>
 
 </div>
 
