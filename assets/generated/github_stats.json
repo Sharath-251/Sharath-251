@@ -1,12 +1,58 @@
 {
   "username": "Sharath-251",
-  "fetched_at": "2026-12-08T04:16:30.973867+00:00",
-  "status": "unavailable",
-  "public_repos": 0,
-  "followers": 0,
-  "following": 0,
+  "fetched_at": "2026-12-08T04:24:02.461727+00:00",
+  "status": "ok",
+  "public_repos": 9,
+  "followers": 4,
+  "following": 3,
+  "created_at": "2026-09-08T05:17:44Z",
   "total_stars": 0,
   "total_forks": 0,
-  "languages": {},
-  "recent_repos": []
+  "languages": {
+    "Python": 3,
+    "TypeScript": 2,
+    "Jupyter Notebook": 2
+  },
+  "recent_repos": [
+    {
+      "name": "Sharath-251",
+      "description": "My github and journey repo",
+      "html_url": "https://github.com/Sharath-251/Sharath-251",
+      "language": "Python",
+      "stars": 0,
+      "updated_at": "2026-12-08T04:17:42Z"
+    },
+    {
+      "name": "MINIIIII",
+      "description": "",
+      "html_url": "https://github.com/Sharath-251/MINIIIII",
+      "language": "Python",
+      "stars": 0,
+      "updated_at": "2026-12-03T05:10:52Z"
+    },
+    {
+      "name": "trade-karo",
+      "description": "",
+      "html_url": "https://github.com/Sharath-251/trade-karo",
+      "language": "Python",
+      "stars": 0,
+      "updated_at": "2026-11-29T15:12:42Z"
+    },
+    {
+      "name": "TRADE",
+      "description": "",
+      "html_url": "https://github.com/Sharath-251/TRADE",
+      "language": "N/A",
+      "stars": 0,
+      "updated_at": "2026-11-26T18:37:06Z"
+    },
+    {
+      "name": "groundwater-level",
+      "description": "",
+      "html_url": "https://github.com/Sharath-251/groundwater-level",
+      "language": "TypeScript",
+      "stars": 0,
+      "updated_at": "2026-11-21T04:16:03Z"
+    }
+  ]
 }
