@@ -49,12 +49,12 @@ def main() -> int:
 
 <br />
 
-<img src="{p["profile_image"]}" width="135" height="135" style="border-radius: 50%; border: 3px solid #A78BFA;" alt="{p["name"]}" />
+<img src="./assets/animated/profile-avatar.svg" width="180" alt="{p["name"]}" />
 
-<br /><br />
+<br />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=false&width=680&lines=Full+Stack+Developer+%7C+AI+Enthusiast+%7C+Marketing+%7C+Product+Testing;CS+Engineering+Student+%40+Maharaja+Institute+of+Technology%2C+Mysore;Always+learning.+Always+building." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=false&width=900&lines=Full+Stack+Developer+%7C+AI+Enthusiast+%7C+Marketing+%7C+Product+Testing;CS+Engineering+Student+%40+Maharaja+Institute+of+Technology%2C+Mysore;Always+learning.+Always+building." alt="Typing SVG" />
 </a>
 
 <br />
