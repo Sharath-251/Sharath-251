@@ -19,7 +19,7 @@ def generate_stats_card(stats: dict) -> str:
     followers = stats.get("followers", 0)
     fetched = html.escape(stats.get("fetched_at", "")[:16].replace("T", " ") or "N/A")
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 205" width="540" height="205">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 205" width="100%">
   <defs>
     <linearGradient id="stSweep" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#090711" stop-opacity="0" />
@@ -89,16 +89,17 @@ def generate_languages_card(stats: dict) -> str:
     y = 66
     for idx, (lang, count) in enumerate(langs):
         pct = round((count / total) * 100, 1)
-        bar_w = max(16, int((count / total) * 300))
+        bar_w = max(16, int((count / total) * 265))
         color = palette[idx % len(palette)]
         delay = f"{idx * 0.25}s"
+        label = html.escape(lang if len(lang) <= 18 else lang[:16] + "..")
         rows.append(
             f'<circle cx="26" cy="{y - 4}" r="4" fill="{color}">'
             f'<animate attributeName="r" values="3;5;3" dur="2s" begin="{delay}" repeatCount="indefinite" />'
             f"</circle>"
-            f'<text x="38" y="{y}" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="12" font-weight="600">{html.escape(lang)}</text>'
-            f'<rect x="165" y="{y - 10}" width="300" height="10" rx="5" fill="#191329" />'
-            f'<rect x="165" y="{y - 10}" width="{bar_w}" height="10" rx="5" fill="{color}">'
+            f'<text x="38" y="{y}" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="12" font-weight="600">{label}</text>'
+            f'<rect x="188" y="{y - 10}" width="265" height="10" rx="5" fill="#191329" />'
+            f'<rect x="188" y="{y - 10}" width="{bar_w}" height="10" rx="5" fill="{color}">'
             f'<animate attributeName="width" values="12;{bar_w};{bar_w}" keyTimes="0;0.25;1" dur="5s" begin="{delay}" repeatCount="indefinite" />'
             f'<animate attributeName="opacity" values="0.75;1;0.75" dur="2.5s" begin="{delay}" repeatCount="indefinite" />'
             f"</rect>"
@@ -112,7 +113,7 @@ def generate_languages_card(stats: dict) -> str:
             "Syncing public repository languages...</text>"
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 205" width="540" height="205">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 205" width="100%">
   <defs>
     <linearGradient id="lgSweep" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#090711" stop-opacity="0" />
@@ -250,7 +251,7 @@ def generate_contribution_snake(stats: dict) -> str:
             f"</rect>"
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" width="100%" height="250">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" width="100%">
   <defs>
     <linearGradient id="snkSweep" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#090711" stop-opacity="0" />

@@ -5,6 +5,7 @@ on:
     paths:
       - "profile.config.json"
       - "scripts/generate_profile.py"
+      - "scripts/generate_animated_panels.py"
   workflow_dispatch:
 
 permissions:
@@ -22,17 +23,19 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Regenerate README.md
-        run: python scripts/generate_profile.py
+      - name: Regenerate animated panels and README.md
+        run: |
+          python scripts/generate_animated_panels.py
+          python scripts/generate_profile.py
 
-      - name: Commit updated README.md if changed
+      - name: Commit updated files if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/animated/
           if ! git diff --cached --quiet; then
-            git commit -m "chore(profile): regenerate README from profile.config.json"
+            git commit -m "chore(profile): regenerate animated panels and README from profile.config.json"
             git push
           else
-            echo "README.md is already up to date."
+            echo "Profile is already up to date."
           fi
