@@ -33,7 +33,8 @@ def main() -> int:
 
     local_imgs = re.findall(r'src="(\./[^"]+)"', text)
     for rel_path in local_imgs:
-        target = ROOT / rel_path.lstrip("./")
+        clean_path = rel_path.split("?", 1)[0]
+        target = ROOT / clean_path.lstrip("./")
         if not target.exists():
             print(f"[FAIL] Missing local asset referenced in README.md: {rel_path}")
             errors += 1

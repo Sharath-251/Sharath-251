@@ -45,11 +45,11 @@ def main() -> int:
 
 <div align="center">
 
-<img src="./assets/midnight-nexus-hero.svg" width="100%" alt="Midnight Nexus Header Banner" />
+<img src="./assets/midnight-nexus-hero.svg?v=2" width="100%" alt="Midnight Nexus Header Banner" />
 
 <br />
 
-<img src="./assets/animated/profile-avatar.svg" width="180" alt="{p["name"]}" />
+<img src="./assets/animated/profile-avatar.svg?v=2" width="165" alt="{p["name"]}" />
 
 <br />
 
