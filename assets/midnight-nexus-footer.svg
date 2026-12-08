@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="100%" height="90">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090711" />
+      <stop offset="50%" stop-color="#151020" />
+      <stop offset="100%" stop-color="#090711" />
+    </linearGradient>
+    <linearGradient id="footerBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090711" stop-opacity="0" />
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#090711" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="90" rx="12" fill="url(#footerBg)" />
+  <rect x="0" y="0" width="1200" height="1.5" fill="url(#footerBorder)" />
+
+  <text x="580" y="50" text-anchor="middle" fill="#4ADE80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="1">
+    nexus@sharath-251:~$ exit 0
+  </text>
+
+  <!-- Blinking Terminal Cursor -->
+  <rect x="692" y="38" width="9" height="16" fill="#A78BFA">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+  </rect>
+</svg>
