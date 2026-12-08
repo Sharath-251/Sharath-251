@@ -96,12 +96,8 @@
 
 <div align="center">
 
-<a href="https://github.com/Sharath-251">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Sharath-251&show_icons=true&bg_color=090711&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&border_color=151020&hide_border=false" alt="GitHub Stats" />
-</a>
-<a href="https://github.com/Sharath-251">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sharath-251&layout=compact&bg_color=090711&title_color=A78BFA&text_color=E2E8F0&border_color=151020&hide_border=false" alt="Top Languages" />
-</a>
+<img src="./assets/generated/stats-card.svg" width="49%" alt="GitHub Telemetry" />
+<img src="./assets/generated/languages-card.svg" width="49%" alt="Language Distribution" />
 
 <br /><br />
 

@@ -1,6 +1,10 @@
 name: GitHub Analytics Refresh
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/generated/**"
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
