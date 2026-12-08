@@ -96,19 +96,17 @@
 
 <div align="center">
 
-<img src="./assets/generated/stats-card.svg" width="49%" alt="GitHub Telemetry" />
-<img src="./assets/generated/languages-card.svg" width="49%" alt="Language Distribution" />
+<a href="https://github.com/Sharath-251">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Sharath-251&show_icons=true&bg_color=090711&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&border_color=151020&hide_border=false" alt="GitHub Stats" />
+</a>
+<a href="https://github.com/Sharath-251">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sharath-251&layout=compact&bg_color=090711&title_color=A78BFA&text_color=E2E8F0&border_color=151020&hide_border=false" alt="Top Languages" />
+</a>
 
 <br /><br />
 
 <a href="https://github.com/Sharath-251">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sharath-251&background=090711&border=151020&stroke=A78BFA&ring=A78BFA&fire=FB5252&currStreakNum=FACC15&sideNums=38BDF8&currStreakLabel=A78BFA&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak" />
-</a>
-
-<br />
-
-<a href="https://github.com/Sharath-251">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sharath-251&bg_color=090711&color=A78BFA&line=38BDF8&point=FB5252&area=true&hide_border=false&border_color=151020" width="95%" alt="Contribution Activity Graph" />
 </a>
 
 <br /><br />
