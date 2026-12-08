@@ -3,6 +3,7 @@
 
 import html
 import json
+import random
 from datetime import date
 from pathlib import Path
 
@@ -182,18 +183,45 @@ def generate_contribution_snake(stats: dict) -> str:
     step = 18
     cell = 14
 
-    # Boustrophedon sweep path through all cols x rows
-    path_coords: list[tuple[int, int]] = []
+    # Build 3 distinct randomized cycles so each 15s cycle moves differently
+    def build_random_cycle(mode: int) -> list[tuple[int, int]]:
+        pts: list[tuple[int, int]] = []
+        if mode == 0:
+            # Column-wise with randomized row direction per column
+            for c in range(cols):
+                r_list = list(range(rows))
+                if random.random() < 0.5:
+                    r_list.reverse()
+                for r in r_list:
+                    pts.append((c, r))
+        elif mode == 1:
+            # Row-wise serpentine with randomized column direction
+            for r in range(rows):
+                c_list = list(range(cols))
+                if (r % 2 == 1) ^ (random.random() < 0.35):
+                    c_list.reverse()
+                for c in c_list:
+                    pts.append((c, r))
+        else:
+            # Reverse column-wise with randomized row order
+            for c in range(cols - 1, -1, -1):
+                r_list = list(range(rows))
+                if random.random() < 0.5:
+                    r_list.reverse()
+                for r in r_list:
+                    pts.append((c, r))
+        return pts
+
+    path_coords: list[tuple[int, int]] = (
+        build_random_cycle(0) + build_random_cycle(1) + build_random_cycle(2)
+    )
     hit_step: dict[tuple[int, int], int] = {}
-    for c in range(cols):
-        r_iter = range(rows) if c % 2 == 0 else range(rows - 1, -1, -1)
-        for r in r_iter:
-            idx = len(path_coords)
-            hit_step[(c, r)] = idx
-            path_coords.append((c, r))
+    for idx, coord in enumerate(path_coords):
+        if coord not in hit_step:
+            hit_step[coord] = idx
 
     n_steps = len(path_coords)
-    dur_sec = 16
+    dur_sec = 42
     key_times = ";".join(f"{i / (n_steps - 1):.4f}" for i in range(n_steps))
 
     # Build grid cell rects
