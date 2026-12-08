@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 190" width="540" height="190">
-  <rect width="540" height="190" rx="12" fill="#090711" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 205" width="540" height="205">
+  <defs>
+    <linearGradient id="lgSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090711" stop-opacity="0" />
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="1" />
+      <stop offset="100%" stop-color="#090711" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="540" height="205" rx="12" fill="#090711" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
   <rect x="0" y="0" width="540" height="36" rx="12" fill="#151020" />
-  <text x="270" y="22" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">
-    LANGUAGE DISTRIBUTION // PUBLIC REPOSITORIES
+  <text x="270" y="22" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">
+    LANGUAGE MATRIX // PUBLIC REPOSITORIES
   </text>
-  <text x="24" y="62" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="12">Python</text><rect x="140" y="52" width="320" height="10" rx="5" fill="#191329" /><rect x="140" y="52" width="137" height="10" rx="5" fill="#A78BFA" /><text x="516" y="62" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">42.9%</text><text x="24" y="86" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="12">TypeScript</text><rect x="140" y="76" width="320" height="10" rx="5" fill="#191329" /><rect x="140" y="76" width="91" height="10" rx="5" fill="#38BDF8" /><text x="516" y="86" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">28.6%</text><text x="24" y="110" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="12">Jupyter Notebook</text><rect x="140" y="100" width="320" height="10" rx="5" fill="#191329" /><rect x="140" y="100" width="91" height="10" rx="5" fill="#4ADE80" /><text x="516" y="110" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">28.6%</text>
+  <rect x="-160" y="35" width="160" height="2" fill="url(#lgSweep)">
+    <animate attributeName="x" values="540;-160" dur="3.4s" repeatCount="indefinite" />
+  </rect>
+  <circle cx="26" cy="62" r="4" fill="#A78BFA"><animate attributeName="r" values="3;5;3" dur="2s" begin="0.0s" repeatCount="indefinite" /></circle><text x="38" y="66" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Python</text><rect x="165" y="56" width="300" height="10" rx="5" fill="#191329" /><rect x="165" y="56" width="128" height="10" rx="5" fill="#A78BFA"><animate attributeName="width" values="12;128;128" keyTimes="0;0.25;1" dur="5s" begin="0.0s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.75;1;0.75" dur="2.5s" begin="0.0s" repeatCount="indefinite" /></rect><text x="518" y="66" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">42.9%</text><circle cx="26" cy="88" r="4" fill="#38BDF8"><animate attributeName="r" values="3;5;3" dur="2s" begin="0.25s" repeatCount="indefinite" /></circle><text x="38" y="92" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="12" font-weight="600">TypeScript</text><rect x="165" y="82" width="300" height="10" rx="5" fill="#191329" /><rect x="165" y="82" width="85" height="10" rx="5" fill="#38BDF8"><animate attributeName="width" values="12;85;85" keyTimes="0;0.25;1" dur="5s" begin="0.25s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.75;1;0.75" dur="2.5s" begin="0.25s" repeatCount="indefinite" /></rect><text x="518" y="92" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">28.6%</text><circle cx="26" cy="114" r="4" fill="#4ADE80"><animate attributeName="r" values="3;5;3" dur="2s" begin="0.5s" repeatCount="indefinite" /></circle><text x="38" y="118" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Jupyter Notebook</text><rect x="165" y="108" width="300" height="10" rx="5" fill="#191329" /><rect x="165" y="108" width="85" height="10" rx="5" fill="#4ADE80"><animate attributeName="width" values="12;85;85" keyTimes="0;0.25;1" dur="5s" begin="0.5s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.75;1;0.75" dur="2.5s" begin="0.5s" repeatCount="indefinite" /></rect><text x="518" y="118" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">28.6%</text>
 </svg>

@@ -16,8 +16,7 @@ All personal details, tech stack items, and curated projects live in `profile.co
 Whenever you push changes to `profile.config.json`, `.github/workflows/profile-refresh.yml` automatically regenerates `README.md`.
 
 ## 3. Automated Workflows
-- **GitHub Analytics (`github-analytics.yml`)**: Runs every 6 hours (and via `workflow_dispatch`). Uses `GITHUB_TOKEN` to fetch public repo/star/follower/language stats and updates `assets/generated/stats-card.svg` and `assets/generated/languages-card.svg`.
-- **Contribution Snake (`contribution-snake.yml`)**: Runs daily at `00:00 UTC` (and via `workflow_dispatch`) to generate `github-contribution-grid-snake-dark.svg` on the `output` branch.
+- **GitHub Analytics (`github-analytics.yml`)**: Runs on every push to `main`, every 2 hours (`0 */2 * * *`), and via `workflow_dispatch`. Uses `GITHUB_TOKEN` to fetch public repos, stars, followers, languages, and the live contribution calendar, regenerating `assets/generated/stats-card.svg`, `assets/generated/languages-card.svg`, and `assets/generated/contribution-snake.svg`.
 - **Profile Refresh (`profile-refresh.yml`)**: Regenerates `README.md` when `profile.config.json` is updated.
 - **Validation (`validate-profile.yml`)**: Validates all SVG XML files and `README.md` local asset references on every push/PR to `main`.
 
