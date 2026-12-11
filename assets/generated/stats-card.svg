@@ -53,6 +53,6 @@
     <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite" />
   </circle>
   <text x="278" y="180" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">
-    LIVE SYNC (UTC): 2026-12-11 01:01
+    LIVE SYNC (UTC): 2026-12-11 17:33
   </text>
 </svg>
