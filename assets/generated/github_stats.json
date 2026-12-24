@@ -1,12 +1,12 @@
 {
   "username": "Sharath-251",
-  "fetched_at": "2026-12-24T04:40:33.178852+00:00",
+  "fetched_at": "2026-12-24T13:08:13.149672+00:00",
   "status": "ok",
   "public_repos": 13,
   "followers": 4,
   "following": 3,
   "created_at": "2026-09-08T05:17:44Z",
-  "total_stars": 3,
+  "total_stars": 4,
   "total_forks": 0,
   "total_contributions": 257,
   "current_streak": 1,
@@ -17,6 +17,14 @@
     "Jupyter Notebook": 2
   },
   "recent_repos": [
+    {
+      "name": "Sharath-251",
+      "description": "My github and journey repo",
+      "html_url": "https://github.com/Sharath-251/Sharath-251",
+      "language": "Python",
+      "stars": 1,
+      "updated_at": "2026-12-24T07:19:28Z"
+    },
     {
       "name": "rainfall",
       "description": "",
@@ -48,14 +56,6 @@
       "language": "N/A",
       "stars": 0,
       "updated_at": "2026-12-10T08:09:05Z"
-    },
-    {
-      "name": "Sharath-251",
-      "description": "My github and journey repo",
-      "html_url": "https://github.com/Sharath-251/Sharath-251",
-      "language": "Python",
-      "stars": 0,
-      "updated_at": "2026-12-08T04:17:42Z"
     }
   ],
   "contribution_days": [
